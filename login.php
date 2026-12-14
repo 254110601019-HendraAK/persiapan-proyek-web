@@ -2,7 +2,7 @@
 session_start();
 require_once 'config.php';
 
-// Jika udah login, langsung arahkan ke folder masing-masing
+// Jika udah login, langsung ke folder masing-masing
 if (isset($_SESSION['role'])) {
     if ($_SESSION['role'] == 'admin') {
         header("Location: admin/");
