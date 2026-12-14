@@ -142,6 +142,6 @@ class Database
     }
 }
 
-// Inisialisasi objek database agar langsung bisa dipanggil di halaman lain
+// Inisialisasi objek database agar bisa dipanggil di halaman lain
 $db = new Database();
 ?>
